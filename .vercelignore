@@ -1,0 +1,5 @@
+analysis/
+docs/
+*.py
+*.md
+!site/**

@@ -1,0 +1,51 @@
+[
+  {
+    "phase": "Now",
+    "window": "Dec 2026 - Feb 2027",
+    "theme": "Know they're OK today",
+    "items": [
+      "KL-1",
+      "KL-2",
+      "KL-3",
+      "KL-4"
+    ],
+    "goal": "Pilot: 300 families, Bengaluru ↔ coastal & south Karnataka",
+    "exit": "≥70% check-in completion for 4 straight weeks"
+  },
+  {
+    "phase": "Next",
+    "window": "Mar - May 2027",
+    "theme": "Share the load",
+    "items": [
+      "KL-5",
+      "KL-6",
+      "KL-7"
+    ],
+    "goal": "Scale to 3,000 families; siblings and neighbours invited",
+    "exit": "≥40% circles with 2+ active members"
+  },
+  {
+    "phase": "Later",
+    "window": "Jun - Sep 2027",
+    "theme": "Help on the ground",
+    "items": [
+      "KL-8",
+      "KL-9",
+      "KL-10"
+    ],
+    "goal": "Paid tier with attendant visits in 3 cities",
+    "exit": "₹299/mo plan: ≥8% free→paid conversion"
+  },
+  {
+    "phase": "Explore",
+    "window": "Parked",
+    "theme": "Bets we're not making yet",
+    "items": [
+      "KL-11",
+      "KL-12",
+      "KL-13"
+    ],
+    "goal": "Revisit after the paid tier proves retention",
+    "exit": "Evidence from 2 user-research rounds"
+  }
+]

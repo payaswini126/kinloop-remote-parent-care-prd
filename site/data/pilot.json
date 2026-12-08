@@ -1,0 +1,93 @@
+{
+  "label": "SYNTHETIC - simulated 8-week pilot of 300 families (seeded), for illustration only",
+  "families": 300,
+  "weeks": 8,
+  "weekly": [
+    {
+      "week": 1,
+      "parent_days": 2100,
+      "covered_days": 898,
+      "checkin_rate_pct": 68.8,
+      "resolved_2h_pct": 86.7,
+      "dose_rate_pct": 72.7,
+      "covered_pct": 42.8
+    },
+    {
+      "week": 2,
+      "parent_days": 2100,
+      "covered_days": 1007,
+      "checkin_rate_pct": 70.9,
+      "resolved_2h_pct": 86.3,
+      "dose_rate_pct": 75.7,
+      "covered_pct": 48.0
+    },
+    {
+      "week": 3,
+      "parent_days": 2100,
+      "covered_days": 1152,
+      "checkin_rate_pct": 76.3,
+      "resolved_2h_pct": 91.6,
+      "dose_rate_pct": 79.3,
+      "covered_pct": 54.9
+    },
+    {
+      "week": 4,
+      "parent_days": 2100,
+      "covered_days": 1328,
+      "checkin_rate_pct": 79.0,
+      "resolved_2h_pct": 89.3,
+      "dose_rate_pct": 84.1,
+      "covered_pct": 63.2
+    },
+    {
+      "week": 5,
+      "parent_days": 2100,
+      "covered_days": 1411,
+      "checkin_rate_pct": 82.3,
+      "resolved_2h_pct": 91.9,
+      "dose_rate_pct": 86.1,
+      "covered_pct": 67.2
+    },
+    {
+      "week": 6,
+      "parent_days": 2100,
+      "covered_days": 1486,
+      "checkin_rate_pct": 82.5,
+      "resolved_2h_pct": 92.1,
+      "dose_rate_pct": 87.7,
+      "covered_pct": 70.8
+    },
+    {
+      "week": 7,
+      "parent_days": 2100,
+      "covered_days": 1479,
+      "checkin_rate_pct": 83.2,
+      "resolved_2h_pct": 94.6,
+      "dose_rate_pct": 87.1,
+      "covered_pct": 70.4
+    },
+    {
+      "week": 8,
+      "parent_days": 2100,
+      "covered_days": 1482,
+      "checkin_rate_pct": 83.6,
+      "resolved_2h_pct": 92.4,
+      "dose_rate_pct": 87.4,
+      "covered_pct": 70.6
+    }
+  ],
+  "cohorts": [
+    {
+      "cohort": "voice",
+      "families": 150,
+      "checkin_rate_pct": 82.1,
+      "dose_rate_pct": 85.6
+    },
+    {
+      "cohort": "tap_only",
+      "families": 150,
+      "checkin_rate_pct": 74.5,
+      "dose_rate_pct": 79.3
+    }
+  ]
+}

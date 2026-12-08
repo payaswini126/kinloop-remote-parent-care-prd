@@ -1,0 +1,29 @@
+{
+  "label": "Demo data for the clickable prototype (fictional family)",
+  "child": "Ananya",
+  "parents": [
+    {"id": "appa", "name": "Appa", "age": 64, "city": "Udupi", "emoji": "👴🏽", "lang": "Kannada", "cutoff": "10:00"},
+    {"id": "amma", "name": "Amma", "age": 59, "city": "Udupi", "emoji": "👵🏽", "lang": "Kannada", "cutoff": "10:00"}
+  ],
+  "meds": [
+    {"id": "m1", "who": "appa", "name": "Metformin 500 mg", "time": "08:30", "left": 6, "perDay": 2},
+    {"id": "m2", "who": "appa", "name": "Glimepiride 1 mg", "time": "08:30", "left": 21, "perDay": 1},
+    {"id": "m3", "who": "amma", "name": "Amlodipine 5 mg", "time": "09:00", "left": 4, "perDay": 1},
+    {"id": "m4", "who": "amma", "name": "Vitamin D3", "time": "13:30", "left": 18, "perDay": 1},
+    {"id": "m5", "who": "appa", "name": "Metformin 500 mg", "time": "20:30", "left": 6, "perDay": 2}
+  ],
+  "circle": [
+    {"step": 1, "who": "Amma & Appa", "how": "Voice nudge in Kannada", "after": "10:00", "emoji": "🔔"},
+    {"step": 2, "who": "Ananya (you)", "how": "Push + auto-call", "after": "10:15", "emoji": "📱"},
+    {"step": 3, "who": "Prakash (neighbour)", "how": "'Please visit' SMS with address", "after": "10:30", "emoji": "🏃🏾"},
+    {"step": 4, "who": "Verified attendant", "how": "Book a door visit (Later phase)", "after": "11:00", "emoji": "🩺"}
+  ],
+  "visits": [
+    {"date": "Thu 10 Dec", "what": "Dr. Shenoy - diabetes review", "who": "appa", "note": "Carry last HbA1c report"},
+    {"date": "Sat 19 Dec", "what": "Lipid profile (fasting)", "who": "amma", "note": "Home sample 7 am"}
+  ],
+  "week": [
+    {"d": "Mon", "s": "ok"}, {"d": "Tue", "s": "ok"}, {"d": "Wed", "s": "late"}, {"d": "Thu", "s": "ok"},
+    {"d": "Fri", "s": "ok"}, {"d": "Sat", "s": "esc"}, {"d": "Sun", "s": "ok"}
+  ]
+}

@@ -1,0 +1,14 @@
+Issue Type,Summary,Description,Epic Name,Priority,Labels,Story Points
+Story,[KL-1] One-tap 'I'm OK' daily check-in,"Parent taps one big button (or gives a missed call) before 10 am; the child sees a green tick. RICE=8100 (R 9000, I 3, C 90%, E 3 pw)",Daily reassurance MVP,Highest,kinloop now,6
+Story,[KL-7] Weekly care digest on WhatsApp,"Sunday summary: check-ins, doses, upcoming appointments, open tasks. RICE=4680 (R 7800, I 1, C 90%, E 1.5 pw)",Shared care load,High,kinloop next,3
+Story,[KL-2] Missed check-in escalation ladder,"No check-in by the cut-off → nudge parent → call neighbour → alert child → book local attendant. RICE=3936 (R 8200, I 3, C 80%, E 5 pw)",Daily reassurance MVP,Highest,kinloop now,10
+Story,[KL-3] Medicine schedule + dose confirm,"Doses from the prescription; parent confirms with one tap or voice; the child sees adherence. RICE=2960 (R 7400, I 2, C 80%, E 4 pw)",Daily reassurance MVP,Highest,kinloop now,8
+Story,[KL-5] Refill predictor + pharmacy reorder,"Counts pills left, warns 5 days before run-out and pre-fills a reorder link. RICE=2893 (R 6200, I 2, C 70%, E 3 pw)",Shared care load,High,kinloop next,6
+Story,[KL-4] Kannada / Hindi voice prompts,"Every parent-side prompt is read aloud in the parent's language; no typing needed. RICE=2275 (R 6500, I 2, C 70%, E 4 pw)",Daily reassurance MVP,Highest,kinloop now,8
+Story,[KL-6] Care circle with shared tasks,"Siblings, neighbours and helpers join with roles; tasks are assigned, not lost in chat. RICE=1387 (R 5200, I 1, C 80%, E 3 pw)",Shared care load,High,kinloop next,6
+Story,[KL-8] Report & appointment vault,"Photos of reports and prescriptions, tagged by doctor and date. RICE=957 (R 4100, I 1, C 70%, E 3 pw)",On-ground help,Medium,kinloop later,6
+Story,[KL-9] BP / sugar log with trends,"Parent or helper logs readings; out-of-range values flag the circle. RICE=760 (R 3800, I 1, C 60%, E 3 pw)",On-ground help,Medium,kinloop later,6
+Story,[KL-10] Verified local attendant visits,"Book a background-checked attendant for a 2-hour visit; OTP check-in at the door. RICE=325 (R 2600, I 2, C 50%, E 8 pw)",On-ground help,Medium,kinloop later,16
+Story,[KL-11] Sibling expense split,"Track who paid for medicines, attendants and tests; settle monthly. RICE=315 (R 2100, I 0.5, C 60%, E 2 pw)",Parking lot,Low,kinloop explore,4
+Story,[KL-13] In-app teleconsult,"Book a video consult with a geriatrician. RICE=90 (R 1800, I 1, C 40%, E 8 pw)",Parking lot,Low,kinloop explore,16
+Story,[KL-12] Smartwatch fall detection,"Auto-escalate on a detected fall from a paired watch. RICE=81 (R 900, I 3, C 30%, E 10 pw)",Parking lot,Low,kinloop explore,20

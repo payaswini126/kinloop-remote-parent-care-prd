@@ -1,0 +1,56 @@
+{
+  "idea_source": {
+    "title": "Fix My Itch by Razorpay - Top 10 problems (Healthcare): \"Why is caring for aging parents for sole earners across cities still fragmented & stressful?\"",
+    "url": "https://razorpay.com/m/fix-my-itch/",
+    "accessed": "2026-12-08"
+  },
+  "also_browsed": {
+    "title": "Loot Drop - Startup Learning Framework (7 failure antipatterns from 1,600+ autopsies); used as a lens for the risk register",
+    "url": "https://www.loot-drop.io/why-they-fail",
+    "accessed": "2026-12-08"
+  },
+  "facts": [
+    {
+      "id": "s1",
+      "stat": "149M",
+      "label": "Indians aged 60+ in 2022 (10.5% of the population)",
+      "source": "UNFPA India Ageing Report 2023",
+      "url": "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
+    },
+    {
+      "id": "s2",
+      "stat": "347M",
+      "label": "projected 60+ population by 2050 (20.8%)",
+      "source": "UNFPA India Ageing Report 2023",
+      "url": "https://india.unfpa.org/sites/default/files/pub-pdf/20230926_india_ageing_report_2023_web_version_.pdf"
+    },
+    {
+      "id": "s3",
+      "stat": "22%",
+      "label": "of older adults lived alone or only with a spouse in 2021, up from 9% in 1992",
+      "source": "UNFPA India, UHC for the Silver Dividend (2025)",
+      "url": "https://india.unfpa.org/sites/default/files/pub-pdf/2025-07/UHC%20for%20the%20Silver%20Dividend.pdf"
+    },
+    {
+      "id": "s4",
+      "stat": "36%",
+      "label": "of older parents have at least one migrant child; 35% are empty nesters",
+      "source": "LASI 2017-18 analysis, PMC10523011",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523011/"
+    },
+    {
+      "id": "s5",
+      "stat": "32.8%",
+      "label": "of adults 60+ report hypertension; ~14% diabetes; 24% have multimorbidity",
+      "source": "LASI multimorbidity study, BMJ Open (PMC8961109)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8961109/"
+    },
+    {
+      "id": "s6",
+      "stat": "800",
+      "label": "elderly patients studied: number of medications was the top predictor of antihypertensive non-adherence",
+      "source": "Determinants of Adherence to Antihypertensives Among Elderly (PMC9741836)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9741836/"
+    }
+  ]
+}

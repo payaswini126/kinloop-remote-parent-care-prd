@@ -1,0 +1,53 @@
+{
+  "north_star": {
+    "name": "Covered parent-days per week",
+    "definition": "Parent-days where the parent checked in (or a missed check-in was resolved by the circle within 2 hours) AND every scheduled dose was confirmed.",
+    "why": "It counts the outcome the child actually wants - a day they did not need to worry about - instead of app opens."
+  },
+  "inputs": [
+    {
+      "name": "Check-in completion",
+      "target": "≥ 75%",
+      "formula": "check-ins ÷ parent-days"
+    },
+    {
+      "name": "Missed check-in resolved < 2 h",
+      "target": "≥ 90%",
+      "formula": "resolved escalations ÷ escalations"
+    },
+    {
+      "name": "Dose confirmation rate",
+      "target": "≥ 80%",
+      "formula": "confirmed doses ÷ scheduled doses"
+    },
+    {
+      "name": "Active care circles (2+ members)",
+      "target": "≥ 40%",
+      "formula": "circles with 2+ weekly active ÷ circles"
+    }
+  ],
+  "guardrails": [
+    {
+      "name": "Parent opt-out rate",
+      "target": "< 5% / month"
+    },
+    {
+      "name": "False-alarm escalations",
+      "target": "< 1 per family / week"
+    },
+    {
+      "name": "Notifications per parent",
+      "target": "≤ 3 / day"
+    }
+  ],
+  "business": [
+    {
+      "name": "W8 family retention",
+      "target": "≥ 55%"
+    },
+    {
+      "name": "Free → paid (Later phase)",
+      "target": "≥ 8%"
+    }
+  ]
+}

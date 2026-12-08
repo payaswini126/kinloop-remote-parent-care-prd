@@ -1,0 +1,132 @@
+{
+  "label": "SYNTHETIC - seeded simulation of a discovery survey, for illustration only",
+  "seed": 20261208,
+  "n": 240,
+  "screener": "Adult children aged 22-40 living 200+ km from at least one parent aged 60+",
+  "headline": {
+    "worried_daily_pct": 62.5,
+    "avg_hours_coordinating": 4.2,
+    "avg_hours_sole_earner": 4.7,
+    "had_missed_med_pct": 63.3,
+    "would_pay_200_plus_pct": 60.4,
+    "sole_earner_pct": 63.3
+  },
+  "tools": [
+    {
+      "label": "Daily phone call",
+      "pct": 85.0
+    },
+    {
+      "label": "Family WhatsApp group",
+      "pct": 66.2
+    },
+    {
+      "label": "Neighbour / relative",
+      "pct": 43.3
+    },
+    {
+      "label": "Pharmacy home delivery",
+      "pct": 35.8
+    },
+    {
+      "label": "Paid attendant / maid",
+      "pct": 23.8
+    },
+    {
+      "label": "Spreadsheet / notes app",
+      "pct": 14.6
+    },
+    {
+      "label": "Nothing structured",
+      "pct": 14.2
+    }
+  ],
+  "top_pain": [
+    {
+      "label": "Not knowing if they are OK today",
+      "pct": 30.4
+    },
+    {
+      "label": "Medicines missed or run out",
+      "pct": 20.4
+    },
+    {
+      "label": "No one local in an emergency",
+      "pct": 18.8
+    },
+    {
+      "label": "Parents hide problems to not worry me",
+      "pct": 12.5
+    },
+    {
+      "label": "Hospital reports scattered",
+      "pct": 10.8
+    },
+    {
+      "label": "Siblings not sharing the load",
+      "pct": 7.1
+    }
+  ],
+  "wtp": [
+    {
+      "label": "₹0",
+      "pct": 18.3
+    },
+    {
+      "label": "₹1-199",
+      "pct": 21.2
+    },
+    {
+      "label": "₹200-499",
+      "pct": 29.6
+    },
+    {
+      "label": "₹500-999",
+      "pct": 22.9
+    },
+    {
+      "label": "₹1,000+",
+      "pct": 7.9
+    }
+  ],
+  "distance": [
+    {
+      "label": "200-500 km",
+      "pct": 36.7
+    },
+    {
+      "label": "500-1,500 km",
+      "pct": 32.9
+    },
+    {
+      "label": "1,500+ km (other state)",
+      "pct": 22.1
+    },
+    {
+      "label": "Abroad",
+      "pct": 8.3
+    }
+  ],
+  "worry_scale": [
+    {
+      "label": "1",
+      "pct": 2.1
+    },
+    {
+      "label": "2",
+      "pct": 10.0
+    },
+    {
+      "label": "3",
+      "pct": 25.4
+    },
+    {
+      "label": "4",
+      "pct": 38.8
+    },
+    {
+      "label": "5",
+      "pct": 23.8
+    }
+  ]
+}

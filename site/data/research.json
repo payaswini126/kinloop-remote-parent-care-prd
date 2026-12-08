@@ -1,0 +1,155 @@
+{
+  "label": "SYNTHETIC personas and interview snippets - composites written for this case study, not real people",
+  "method": [
+    {
+      "step": "Desk research",
+      "detail": "UNFPA India Ageing Report 2023, LASI 2017-18 papers, Fix My Itch problem statement"
+    },
+    {
+      "step": "Survey (simulated)",
+      "detail": "n=240 adult children 200+ km from a parent 60+; seeded simulation shows the analysis plan"
+    },
+    {
+      "step": "Interview guide",
+      "detail": "8 x 30-min calls planned: 5 children, 3 parents; script in docs/PRD.md"
+    },
+    {
+      "step": "Affinity map",
+      "detail": "Notes clustered into 6 pain themes → 4 jobs-to-be-done"
+    }
+  ],
+  "personas": [
+    {
+      "name": "Ananya, 27",
+      "role": "Primary user · the far-away child",
+      "colour": "peri",
+      "emoji": "👩🏽‍💻",
+      "bio": "Product analyst in Koramangala, Bengaluru. Only child and sole earner for her parents in Udupi (401 km away). Dad, 64, is diabetic; Mum, 59, has high BP.",
+      "goals": [
+        "Know by 10 am that both are fine",
+        "Stop being the family's human reminder app"
+      ],
+      "pains": [
+        "Calls go unanswered and she spirals",
+        "Found out about a missed BP tablet a week later"
+      ],
+      "quote": "I check the family group between every meeting. It's not care, it's anxiety."
+    },
+    {
+      "name": "Rahul, 34",
+      "role": "Primary user · sole earner, sibling abroad",
+      "colour": "marigold",
+      "emoji": "👨🏻‍🔧",
+      "bio": "Plant engineer in Pune. Widowed mother, 71, lives alone in Mysuru with arthritis. Sister in Dubai sends money but can't help on the ground.",
+      "goals": [
+        "One person local who will actually go and check",
+        "Share tasks with his sister fairly"
+      ],
+      "pains": [
+        "Neighbour is kind but has no idea what to do",
+        "Every emergency starts from zero"
+      ],
+      "quote": "When Amma fell, it took me 3 hours of calls just to get someone to her door."
+    },
+    {
+      "name": "Shanta, 68",
+      "role": "Secondary user · the parent",
+      "colour": "mint",
+      "emoji": "👵🏽",
+      "bio": "Retired school teacher in Udupi. Uses a basic Android for WhatsApp and YouTube bhajans. Reads Kannada comfortably, English slowly.",
+      "goals": [
+        "Not be a burden",
+        "Keep her independence"
+      ],
+      "pains": [
+        "Hates feeling 'monitored'",
+        "Small text, too many apps, OTPs"
+      ],
+      "quote": "Tell me one button. I will press one button. Not ten."
+    },
+    {
+      "name": "Prakash, 45",
+      "role": "Supporting user · local helper",
+      "colour": "pink",
+      "emoji": "🧑🏾‍🦱",
+      "bio": "Neighbour who runs a medical shop two lanes away. Happy to help but busy from 9 am to 9 pm.",
+      "goals": [
+        "Be told clearly when he's needed",
+        "Not get 20 calls a day"
+      ],
+      "pains": [
+        "Vague 'please check on Amma' messages",
+        "No way to say 'done'"
+      ],
+      "quote": "Give me a clear message and I'll be there in 10 minutes."
+    }
+  ],
+  "jtbd": [
+    {
+      "when": "it's 10 am and I haven't heard from my parents",
+      "want": "a calm signal that they're OK",
+      "so": "I can focus on work without spiralling",
+      "theme": "Reassurance"
+    },
+    {
+      "when": "a dose is due and I'm 400 km away",
+      "want": "to know it was taken (or nudge someone)",
+      "so": "a skipped BP tablet doesn't become a hospital visit",
+      "theme": "Adherence"
+    },
+    {
+      "when": "something seems wrong and nobody answers",
+      "want": "the right local person to go to the door, fast",
+      "so": "help starts in minutes, not hours of calls",
+      "theme": "Escalation"
+    },
+    {
+      "when": "I'm the parent and my child keeps calling to check",
+      "want": "one easy way to say 'I'm fine' in my language",
+      "so": "I feel respected, not watched",
+      "theme": "Dignity"
+    }
+  ],
+  "problem": {
+    "statement": "Adult children who live in another city - often the sole earner - have no reliable, low-effort way to know their ageing parents are OK each day, to make sure medicines are taken, or to get local help fast when something goes wrong. Care runs on phone calls, WhatsApp groups and goodwill, so it is fragmented, stressful and fails exactly when it matters.",
+    "hmw": "How might we give a far-away child daily peace of mind - without making their parents feel watched or adding another app they can't use?",
+    "five_whys": [
+      "Why is the child stressed? → They don't know if their parents are OK today.",
+      "Why don't they know? → The only signal is a phone call, which parents miss or skip.",
+      "Why is a call the only signal? → No lightweight 'I'm fine' channel exists that parents will actually use.",
+      "Why won't parents use apps? → Apps are text-heavy, English-first and feel like surveillance.",
+      "Why does it fail in emergencies? → Local helpers have no clear trigger or protocol, so every crisis starts from zero."
+    ],
+    "non_goals": [
+      "Not a medical device or diagnosis tool",
+      "Not 24x7 nursing or home-care staffing (Later: partner attendants only)",
+      "Not CCTV / location tracking of parents"
+    ]
+  },
+  "risks": [
+    {
+      "risk": "Parents feel surveilled and stop checking in",
+      "type": "Value",
+      "mitigation": "Parent controls what is shared; one-tap 'I'm fine'; framed as 'saying good morning'",
+      "lesson": "Building for the buyer, not the user"
+    },
+    {
+      "risk": "Neighbours burn out from alerts",
+      "type": "Usability",
+      "mitigation": "Ladder calls the neighbour only after parent + child steps fail; ≤1 false alarm/week guardrail",
+      "lesson": "Ignoring the supply side"
+    },
+    {
+      "risk": "Willingness to pay is low for 'reassurance'",
+      "type": "Viability",
+      "mitigation": "Free core; charge for attendant visits (Later) where money already changes hands",
+      "lesson": "Monetising too early"
+    },
+    {
+      "risk": "Health data privacy (DPDP Act 2023)",
+      "type": "Feasibility",
+      "mitigation": "Consent per data type, data minimisation, no diagnosis claims",
+      "lesson": "Compliance as an afterthought"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# robots.txt for https://kinloop-remote-parent-care-prd.vercel.app/
+User-agent: *
+Allow: /
+
+Sitemap: https://kinloop-remote-parent-care-prd.vercel.app/sitemap.xml

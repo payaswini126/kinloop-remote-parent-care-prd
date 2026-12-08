@@ -6,7 +6,7 @@
 ![KinLoop showcase, desktop](docs/screenshots/desktop.png)
 
 ## Live demo
-**https://kinloop-remote-parent-care-prd.vercel.app** (set up as a Vercel import of this repo)
+**https://kinloop-remote-parent-care-prd.vercel.app**
 
 - `/` is the story: an interactive hero (bend the Bengaluru ↔ Udupi "care thread", click or drag to send check-ins), the problem, and the PM process
 - `/prd/` is the full PRD

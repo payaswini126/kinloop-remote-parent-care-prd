@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KinLoop PRD · Remote parent-care companion</title>
+<meta name="description" content="Product Requirements Document for KinLoop: problem framing, user research (synthetic personas and survey, clearly labelled), JTBD, RICE and MoSCoW prioritisation, North Star metric tree, roadmap and risks.">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/vendor/lenis.css">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><nav class="nav__inner" aria-label="Main">
+  <a class="brand" href="/"><span class="brand__dot" aria-hidden="true"></span><span>KinLoop</span></a>
+  <a class="navlink" href="/">Story</a>
+  <a class="navlink" href="/prd/" aria-current="page">PRD</a>
+  <a class="navlink" href="/prototype/">Prototype</a>
+</nav></header>
+
+<main id="main">
+<header class="prd-hero">
+  <div class="blob c-peri" style="width:420px;height:420px;right:-120px;top:40px" aria-hidden="true"></div>
+  <div class="blob c-mari" style="width:220px;height:220px;right:260px;top:300px;animation-delay:-4s" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hud-row hud reveal"><span>PRD · v1.0</span><span>Status: Ready for review</span><span>Updated 08 Dec 2026</span></div>
+    <h1 data-split>KinLoop: a daily <span class="serif">"I'm OK"</span> for parents far away.</h1>
+    <p class="lead reveal" style="--d:.3s">A remote parent-care companion for sole earners in India. MVP scope: one-tap check-ins, dose confirmation, a missed check-in escalation ladder and Kannada/Hindi voice prompts.</p>
+    <div class="docmeta hairline reveal" style="--d:.45s;--cols:4">
+      <div class="hud">Owner<b>Payaswini N (PM)</b></div>
+      <div class="hud">Team<b>2 eng · 1 design · 1 data</b></div>
+      <div class="hud">Pilot<b>300 families, Karnataka</b></div>
+      <div class="hud">North Star<b>Covered parent-days / week</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap prd-layout">
+  <nav class="toc" aria-label="PRD sections">
+    <a href="#problem"><span>01</span>Problem</a>
+    <a href="#research"><span>02</span>User research</a>
+    <a href="#jtbd"><span>03</span>Jobs to be done</a>
+    <a href="#scope"><span>04</span>Solution &amp; scope</a>
+    <a href="#prioritise"><span>05</span>Prioritisation</a>
+    <a href="#metrics"><span>06</span>Success metrics</a>
+    <a href="#roadmap"><span>07</span>Roadmap</a>
+    <a href="#risks"><span>08</span>Risks</a>
+    <a href="#launch"><span>09</span>Launch plan</a>
+    <a href="#sources"><span>↗</span>Sources</a>
+  </nav>
+
+  <div>
+    <section class="prd-sec" id="problem" aria-labelledby="h-problem">
+      <span class="mono">01 · Problem framing</span>
+      <h2 id="h-problem" class="reveal">The problem</h2>
+      <div class="card c-cream reveal" style="margin-bottom:22px"><p class="lead" id="problem-statement" style="margin:0;max-width:none"></p></div>
+      <div class="bento">
+        <div class="card c-lime span-6 reveal"><span class="mono">How might we</span><p class="quote" id="hmw" style="margin-top:10px"></p></div>
+        <div class="card span-6 reveal" style="--d:.08s"><span class="mono">Non-goals</span><ul id="non-goals" style="margin:12px 0 0;padding-left:18px"></ul></div>
+      </div>
+      <h3 style="margin-top:36px" class="reveal">5 whys</h3>
+      <ol class="why-list" id="whys"></ol>
+      <p class="label-note">Problem source: Razorpay <a href="https://razorpay.com/m/fix-my-itch/">Fix My Itch</a>, Top 10 (Healthcare). Context: UNFPA India Ageing Report 2023; LASI 2017-18.</p>
+    </section>
+
+    <section class="prd-sec" id="research" aria-labelledby="h-research">
+      <span class="mono">02 · User research</span>
+      <h2 id="h-research" class="reveal">What we'd learn, and how <span class="tag-synth">synthetic</span></h2>
+      <p class="reveal">No real interviews were run for this portfolio piece. The survey below is a <strong>seeded simulation (n=240)</strong> in <code>analysis/generate_data.py</code>. It shows the screener, the questions and how the results would be read. Personas are composites. Treat every number in this section as illustrative.</p>
+      <div class="hairline" id="method" style="--cols:4;margin:26px 0"></div>
+      <div class="bento" id="survey-kpis"></div>
+      <div class="bento" style="margin-top:16px">
+        <div class="card span-6 reveal"><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px"><h3 style="margin:0">Survey readout</h3>
+          <div class="seg" id="survey-seg" role="group" aria-label="Choose survey question"><button data-v="top_pain" aria-pressed="true">Top pain</button><button data-v="tools" aria-pressed="false">Tools used</button><button data-v="wtp" aria-pressed="false">Pay / month</button></div></div>
+          <div class="bars" id="survey-bars" aria-live="polite"></div>
+          <p class="label-note">SYNTHETIC · seeded simulation, % of 240 respondents</p></div>
+        <div class="card c-sky span-6 reveal" style="--d:.08s"><h3>Insights → decisions</h3>
+          <ol style="padding-left:20px;margin:0;display:grid;gap:10px">
+            <li><b>"Not knowing if they're OK today"</b> is the #1 pain → the MVP starts with a daily check-in, not a health record.</li>
+            <li>The <b>family WhatsApp group</b> is the main tool → the digest goes out on WhatsApp instead of asking people to open another dashboard.</li>
+            <li>Parents <b>hide problems</b> so children won't worry → the parent side has to feel like saying good morning, not like being reported on.</li>
+            <li>Willingness to pay for reassurance alone is modest → the core stays free; on-ground help is the paid tier.</li>
+          </ol></div>
+      </div>
+      <h3 style="margin-top:40px" class="reveal">Personas <span class="tag-synth">synthetic</span></h3>
+      <div class="bento" id="personas"></div>
+    </section>
+
+    <section class="prd-sec" id="jtbd" aria-labelledby="h-jtbd">
+      <span class="mono">03 · Jobs to be done</span>
+      <h2 id="h-jtbd" class="reveal">Four jobs, written as job stories.</h2>
+      <div class="bento" id="jobs"></div>
+    </section>
+
+    <section class="prd-sec" id="scope" aria-labelledby="h-scope">
+      <span class="mono">04 · Solution &amp; scope</span>
+      <h2 id="h-scope" class="reveal">MVP: reassurance first.</h2>
+      <div class="bento">
+        <div class="card c-mint span-6 reveal"><h3>User stories (MVP)</h3><ul style="padding-left:18px;margin:0;display:grid;gap:8px">
+          <li>As a <b>parent</b>, I can tap one big button or give a missed call to say I'm OK, so my child stops worrying.</li>
+          <li>As a <b>child</b>, I see a green tick for each parent by 10 am, so I don't have to call during meetings.</li>
+          <li>As a <b>child</b>, I see which doses were confirmed today and which are pending.</li>
+          <li>As a <b>neighbour</b>, I get one clear SMS with the address and a "she's fine" button only when I'm needed.</li>
+        </ul></div>
+        <div class="card span-6 reveal" style="--d:.08s"><h3>Acceptance criteria · KL-2 ladder</h3><ul style="padding-left:18px;margin:0;display:grid;gap:8px;font-size:.95rem">
+          <li><b>Given</b> no check-in by the parent's cut-off, <b>when</b> 0 min pass, <b>then</b> the parent gets a voice re-prompt.</li>
+          <li><b>When</b> 15 min pass unresolved, <b>then</b> the child gets a push notification and an automatic call.</li>
+          <li><b>When</b> 30 min pass unresolved, <b>then</b> the first local circle member gets an SMS with the address.</li>
+          <li><b>When</b> anyone marks "OK", <b>then</b> the ladder stops and everyone sees who resolved it and when.</li>
+          <li>The ladder never fires more than once a day, and a parent can snooze it for travel.</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section class="prd-sec" id="prioritise" aria-labelledby="h-prio">
+      <span class="mono">05 · Prioritisation</span>
+      <h2 id="h-prio" class="reveal">RICE, then MoSCoW, then judgment.</h2>
+      <p class="reveal">Reach = families per quarter (out of a 10,000 sign-up funnel) · Impact 0.25-3 · Confidence % · Effort in person-weeks. The same model is in <code>docs/kinloop-rice-prioritisation.xlsx</code> (live formulas) and <code>docs/jira-backlog.csv</code> (Jira import). Click a column header to sort.</p>
+      <div class="table-wrap reveal"><table id="rice"><caption class="sr-only">RICE scores for the KinLoop backlog</caption><thead><tr>
+        <th scope="col"><button data-k="rank">#</button></th><th scope="col"><button data-k="name">Feature</button></th>
+        <th scope="col"><button data-k="reach">Reach</button></th><th scope="col"><button data-k="impact">Impact</button></th>
+        <th scope="col"><button data-k="confidence">Conf.</button></th><th scope="col"><button data-k="effort">Effort</button></th>
+        <th scope="col"><button data-k="score">RICE ↓</button></th><th scope="col"><button data-k="moscow">MoSCoW</button></th></tr></thead><tbody></tbody></table></div>
+      <div class="card c-mari reveal" style="margin:18px 0 28px"><b>Override, on purpose:</b> KL-7 (weekly digest) ranks #2 on RICE because it is cheap and reaches many users, but it summarises data from KL-1 and KL-3, so it ships in <b>Next</b>. KL-4 (voice) ranks #6 but is a <b>Must</b>: without it, parents who aren't comfortable with English text never check in, and the North Star falls apart.</div>
+      <h3 class="reveal">MoSCoW board</h3>
+      <div class="moscow" id="moscow"></div>
+    </section>
+
+    <section class="prd-sec" id="metrics" aria-labelledby="h-metrics">
+      <span class="mono">06 · Success metrics</span>
+      <h2 id="h-metrics" class="reveal">North Star: <span class="serif">covered</span> parent-days.</h2>
+      <div class="nsm">
+        <div class="card c-plum nsm-star wipe"><span class="mono" style="color:var(--lime)">★ North Star metric</span><h3 id="nsm-name" style="font-size:clamp(1.8rem,4vw,3rem);margin:12px 0"></h3><p id="nsm-def" class="muted" style="max-width:60ch;margin:0 auto 10px"></p><p id="nsm-why" style="max-width:60ch;margin:0 auto"></p></div>
+        <div class="nsm-inputs" id="inputs"></div>
+        <div class="bento"><div class="card span-6 reveal"><h3>Guardrails</h3><ul id="guards" style="padding-left:18px;margin:0"></ul></div><div class="card c-pink span-6 reveal" style="--d:.08s"><h3>Business</h3><ul id="biz" style="padding-left:18px;margin:0"></ul></div></div>
+        <div class="card reveal"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><h3 style="margin:0">Pilot dashboard <span class="tag-synth">synthetic</span></h3>
+          <div class="seg" id="metric-seg" role="group" aria-label="Choose metric"><button data-v="covered_pct" aria-pressed="true">Covered days</button><button data-v="checkin_rate_pct" aria-pressed="false">Check-ins</button><button data-v="dose_rate_pct" aria-pressed="false">Doses</button><button data-v="resolved_2h_pct" aria-pressed="false">Resolved &lt;2h</button></div></div>
+          <svg class="chart" id="chart" viewBox="0 0 720 280" role="img" aria-label="Weekly pilot metric line chart"></svg>
+          <div class="bento" id="cohorts" style="margin-top:8px"></div>
+          <p class="label-note">SYNTHETIC · simulated 8-week pilot, 300 families, from analysis/run_sql.py → analysis/sql/north_star.sql</p></div>
+      </div>
+    </section>
+
+    <section class="prd-sec" id="roadmap" aria-labelledby="h-road">
+      <span class="mono">07 · Roadmap</span>
+      <h2 id="h-road" class="reveal">Now · Next · Later.</h2>
+      <div class="road" id="road"></div>
+    </section>
+
+    <section class="prd-sec" id="risks" aria-labelledby="h-risks">
+      <span class="mono">08 · Risks &amp; assumptions</span>
+      <h2 id="h-risks" class="reveal">What could kill it.</h2>
+      <p class="reveal muted">Grouped by the four product risks (value, usability, viability, feasibility). I read <a href="https://www.loot-drop.io/why-they-fail">Loot Drop's startup failure framework</a> while writing this; the lessons are my own wording.</p>
+      <div class="table-wrap reveal"><table><thead><tr><th scope="col">Risk</th><th scope="col">Type</th><th scope="col">Mitigation</th><th scope="col">Lesson</th></tr></thead><tbody id="risk-rows"></tbody></table></div>
+    </section>
+
+    <section class="prd-sec" id="launch" aria-labelledby="h-launch">
+      <span class="mono">09 · Launch &amp; experiment plan</span>
+      <h2 id="h-launch" class="reveal">Pilot, measure, then scale.</h2>
+      <div class="hairline" style="--cols:3">
+        <div class="reveal"><span class="mono muted">Hypothesis</span><p style="margin-top:8px">If parents hear a voice prompt in their own language, daily check-in completion will be at least 5 points higher than with tap-only prompts.</p></div>
+        <div class="reveal" style="--d:.08s"><span class="mono muted">Design</span><p style="margin-top:8px">300 families, randomised 50/50 into voice vs tap-only for 8 weeks. Primary metric: check-in rate. Secondary: dose rate and opt-outs.</p></div>
+        <div class="reveal" style="--d:.16s"><span class="mono muted">Decision rule</span><p style="margin-top:8px">Scale to "Next" if covered parent-days ≥ 65% by week 6 and opt-outs stay under 5% a month. Otherwise, run another discovery round with parents.</p></div>
+      </div>
+      <div class="card c-cream reveal" style="margin-top:18px"><h3>Sprint plan (Jira, 2-week sprints)</h3><p style="margin:0">S1: KL-1 check-in and the parent home screen · S2: KL-3 dose schedule · S3: KL-2 ladder and SMS · S4: KL-4 Kannada voice, plus pilot onboarding. The backlog import is in <code>docs/jira-backlog.csv</code>; story points are effort × 2.</p></div>
+    </section>
+
+    <section class="prd-sec" id="sources" aria-labelledby="h-src">
+      <span class="mono">↗ Sources</span>
+      <h2 id="h-src" class="reveal">Sources</h2>
+      <ul class="src-list" id="src-list"></ul>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer class="footer"><div class="wrap">
+  <p class="big">Next: <a href="/prototype/" style="color:var(--marigold)">try it <span class="serif">yourself</span> →</a></p>
+  <p style="color:#CFC6E4;max-width:60ch">KinLoop is a portfolio concept by Payaswini N. Synthetic data is labelled; public facts are cited.</p>
+</div></footer>
+
+<script src="/vendor/lenis.min.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/prd.js"></script>
+</body>
+</html>

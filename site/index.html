@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KinLoop · Product case study: caring for ageing parents from another city</title>
+<meta name="description" content="A Product Manager case study by Payaswini N: PRD, user research, JTBD, RICE/MoSCoW, North Star metrics, roadmap and a clickable prototype for KinLoop, a remote parent-care companion for sole earners in India.">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/vendor/lenis.css">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><nav class="nav__inner" aria-label="Main">
+  <a class="brand" href="/"><span class="brand__dot" aria-hidden="true"></span><span>KinLoop</span></a>
+  <a class="navlink" href="/" aria-current="page">Story</a>
+  <a class="navlink" href="/prd/">PRD</a>
+  <a class="navlink" href="/prototype/">Prototype</a>
+</nav></header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <canvas id="hero-canvas" aria-label="Interactive illustration: a dotted care thread between Udupi and Bengaluru. Move to bend it, click or drag to send check-in hearts." role="img"></canvas>
+  <div class="hud-corner hud-tl hud" aria-hidden="true">
+    <b>Directions:</b><br>1. Move cursor to bend the thread<br>2. Click / drag to send check-ins<br>3. Scroll to continue
+  </div>
+  <div class="wrap hero__content">
+    <div class="hud-row hud reveal"><span>2026 Edition</span><span>Project No.004</span><span>Product Management</span><span>Payaswini N · Bengaluru</span></div>
+    <h1 id="hero-title" data-split>Care that <span class="serif">travels</span> 401&nbsp;km.</h1>
+    <p class="hero__lede reveal" style="--d:.35s">KinLoop is a product case study for India's sole earners who look after ageing parents from another city: a daily "I'm OK" signal, medicine nudges and a local escalation ladder, without making parents feel watched.</p>
+    <div class="hero__ctas reveal" style="--d:.5s">
+      <a class="btn" href="/prd/" data-magnet>Read the PRD <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn--lime" href="/prototype/" data-magnet>Try the prototype <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+    <div class="hero__readout hud reveal" style="--d:.65s" aria-live="polite">♥ check-ins sent <b id="ping-count">0</b></div>
+  </div>
+  <span class="sticker c-mari s-itch" style="top:22%;right:34%;rotate:-8deg" data-rot="-8">Fix My Itch · Top 10 🧡</span>
+  <span class="sticker c-pink s-hide-m" style="bottom:26%;right:6%;rotate:6deg;animation-delay:-2s" data-rot="6">PRD + prototype ✦</span>
+  <span class="sticker c-mint s-hide-m" style="top:50%;left:64%;rotate:-4deg;animation-delay:-3.5s" data-rot="-4">RICE ✓ MoSCoW ✓</span>
+  <div class="hud-corner hud-bl hud scroll-cue"><i aria-hidden="true"></i>Scroll to continue</div>
+  <div class="hud-corner hud-br hud" aria-hidden="true"><span id="hud-xy">X 0000 · Y 0000</span><br>BLR → UDUPI · NH75</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track">
+  <span>Problem framing</span><span>User research</span><span>Jobs-to-be-done</span><span>RICE + MoSCoW</span><span>North Star metric</span><span>Roadmap</span><span>Clickable prototype</span>
+  <span>Problem framing</span><span>User research</span><span>Jobs-to-be-done</span><span>RICE + MoSCoW</span><span>North Star metric</span><span>Roadmap</span><span>Clickable prototype</span>
+</div></div>
+
+<section class="sec" aria-labelledby="itch">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">01 / The itch</span>
+      <div>
+        <h2 id="itch" data-split>Sole earners are running <span class="serif">elder care</span> on WhatsApp.</h2>
+        <p class="lead reveal">Razorpay's <a href="https://razorpay.com/m/fix-my-itch/">Fix My Itch</a> list puts this in its Top 10: <em>"Why is caring for aging parents for sole earners across cities still fragmented &amp; stressful?"</em> India is ageing fast, children move away for work, and the daily question "are they OK?" is answered by missed calls and hope.</p>
+      </div>
+    </div>
+    <div class="bento" id="facts" aria-live="polite"></div>
+    <p class="label-note reveal">Every number above is real and linked to its public source. Research data later in this case study is labelled <span class="tag-synth">synthetic</span>.</p>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="day" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">02 / A Tuesday</span><h2 id="day" data-split>One morning, <span class="serif">with</span> KinLoop.</h2></div>
+    <div class="sticky-story">
+      <div class="sticky-story__pin"><div class="phone-stage" aria-hidden="true">
+        <div class="scene on" data-scene="0">💊<small>08:30 · dose due</small></div>
+        <div class="scene" data-scene="1">⏰<small>10:00 · no check-in</small></div>
+        <div class="scene" data-scene="2">🪜<small>10:15 · ladder starts</small></div>
+        <div class="scene" data-scene="3">🏃🏾<small>10:31 · neighbour at door</small></div>
+        <div class="scene" data-scene="4">💌<small>Sunday · care digest</small></div>
+      </div></div>
+      <div>
+        <article class="story-step on" data-step="0"><span class="time">08:30</span><h3>Appa's Metformin is due.</h3><p class="muted">A Kannada voice prompt plays on his phone. One tap on "Taken". In Bengaluru, Ananya's home screen ticks green, so she doesn't need to call.</p></article>
+        <article class="story-step" data-step="1"><span class="time">10:00</span><h3>Amma hasn't said good morning.</h3><p class="muted">The 10 am cut-off passes with no check-in. Today, that would mean six unanswered calls and a spiral. KinLoop starts a calm, timed ladder instead.</p></article>
+        <article class="story-step" data-step="2"><span class="time">10:15</span><h3>Nudge, then the child, then someone local.</h3><p class="muted">Step 1 re-prompts Amma by voice. Step 2 alerts Ananya. Step 3 sends Prakash, the neighbour, a clear "please visit" SMS with the address and a one-tap "she's fine".</p></article>
+        <article class="story-step" data-step="3"><span class="time">10:31</span><h3>Phone was on silent. All OK.</h3><p class="muted">Prakash taps "She's fine". The ladder closes in 31 minutes, inside the 2-hour target, and the day still counts toward the North Star.</p></article>
+        <article class="story-step" data-step="4"><span class="time">Sunday</span><h3>A digest, not a dashboard.</h3><p class="muted">A WhatsApp summary goes to the circle: 6/7 check-ins, 92% doses, Amlodipine refill in 4 days, Dr. Shenoy on Thursday.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="pm" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">03 / The PM work</span><h2 id="pm" data-split>From itch to <span class="serif">roadmap</span>.</h2></div>
+    <div class="hairline" style="--cols:3">
+      <div class="reveal"><span class="mono muted">Discover</span><h3>Desk + user research</h3><p class="muted">UNFPA and LASI data sized the problem; a simulated n=240 survey and 4 personas show the analysis plan.</p></div>
+      <div class="reveal" style="--d:.08s"><span class="mono muted">Define</span><h3>Problem, HMW, 5 whys</h3><p class="muted">One problem statement, explicit non-goals (no CCTV, no diagnosis), 4 job stories.</p></div>
+      <div class="reveal" style="--d:.16s"><span class="mono muted">Prioritise</span><h3>RICE + MoSCoW</h3><p class="muted">13 backlog items scored in Python and Excel; one documented override where dependencies beat score.</p></div>
+      <div class="reveal"><span class="mono muted">Measure</span><h3>North Star tree</h3><p class="muted">"Covered parent-days per week", 4 input metrics, 3 guardrails, computed with SQL on a simulated pilot.</p></div>
+      <div class="reveal" style="--d:.08s"><span class="mono muted">Plan</span><h3>Now / Next / Later</h3><p class="muted">Phased roadmap with exit criteria, Jira-importable backlog CSV and a risk register.</p></div>
+      <div class="reveal" style="--d:.16s"><span class="mono muted">Prototype</span><h3>Clickable app</h3><p class="muted">Child and parent views, a live escalation ladder, dose ticks and refill warnings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="pilot" style="padding-top:0">
+  <div class="wrap">
+    <div class="bento">
+      <div class="card c-plum span-7 wipe">
+        <span class="tag-synth">Synthetic pilot</span>
+        <h2 id="pilot" style="margin-top:16px">Covered parent-days rose from <span class="serif" style="color:var(--lime)"><span data-count="42.8" data-suf="%">42.8%</span></span> to <span class="serif" style="color:var(--lime)"><span data-count="70.6" data-suf="%">70.6%</span></span>.</h2>
+        <p class="muted">Seeded 8-week simulation of 300 families, computed with <code>analysis/sql/north_star.sql</code>. It shows how the pilot would be read, not a real outcome.</p>
+      </div>
+      <div class="card c-lime span-5 lift wipe" style="--d:.1s">
+        <div class="icon-bubble" aria-hidden="true">🗣️</div>
+        <div class="big-num" data-count="7.6" data-pre="+" data-suf=" pts">+7.6 pts</div>
+        <p style="margin-top:8px">Check-in rate gap between the Kannada-voice cohort and tap-only (82.1% vs 74.5%, synthetic). This is the bet behind KL-4.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="doors" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">04 / Open the work</span><h2 id="doors" data-split>Two doors.</h2></div>
+    <div class="bento">
+      <a class="card c-peri span-6 door lift reveal" href="/prd/" data-tilt>
+        <div><span class="mono">Document · 9 sections</span><h3>Product Requirements Doc</h3><p style="max-width:24ch">Research, JTBD, RICE, North Star, roadmap and risks, all in one scroll.</p></div>
+        <div class="meta"><span class="pill">~12 min read</span><span class="go" aria-hidden="true">→</span></div>
+        <svg class="peek" viewBox="0 0 200 160" aria-hidden="true"><rect x="10" y="10" width="180" height="140" rx="18" fill="#fff" stroke="#17131F" stroke-width="3"/><rect x="28" y="32" width="90" height="12" rx="6" fill="#17131F"/><rect x="28" y="56" width="140" height="8" rx="4" fill="#A99BF0"/><rect x="28" y="72" width="120" height="8" rx="4" fill="#FFC24B"/><rect x="28" y="88" width="132" height="8" rx="4" fill="#FF7A5C"/><rect x="28" y="110" width="60" height="22" rx="11" fill="#DFFF3A" stroke="#17131F" stroke-width="2"/></svg>
+      </a>
+      <a class="card c-coral span-6 door lift reveal" style="--d:.1s" href="/prototype/" data-tilt>
+        <div><span class="mono">Interactive · 4 screens</span><h3>Clickable prototype</h3><p style="max-width:24ch">Switch between Ananya and Amma, miss a check-in and watch the ladder work.</p></div>
+        <div class="meta"><span class="pill">Works on mobile</span><span class="go" aria-hidden="true">↗</span></div>
+        <svg class="peek" viewBox="0 0 200 200" aria-hidden="true"><rect x="50" y="10" width="110" height="190" rx="24" fill="#17131F"/><rect x="58" y="20" width="94" height="170" rx="18" fill="#FFF6DA"/><circle cx="105" cy="80" r="30" fill="#BDEFD5" stroke="#17131F" stroke-width="3"/><path d="M92 80l9 9 17-18" stroke="#17131F" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="70" y="130" width="70" height="20" rx="10" fill="#DFFF3A" stroke="#17131F" stroke-width="2"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p class="mono" style="color:#CFC6E4">KinLoop · Product case study · 2026</p>
+    <p class="big">Peace of mind,<br><span class="serif" style="color:var(--marigold)">one tap</span> a day.</p>
+    <p style="max-width:60ch;color:#CFC6E4">By Payaswini N, Bengaluru. Idea from <a href="https://razorpay.com/m/fix-my-itch/">Razorpay Fix My Itch</a>; risk lens from <a href="https://www.loot-drop.io/why-they-fail">Loot Drop</a>. KinLoop is a concept, not a live service. Personas, survey and pilot data are synthetic. Public statistics are cited where they appear.</p>
+    <p><a href="https://github.com/payaswini126/kinloop-remote-parent-care-prd">Source on GitHub</a> · <a href="https://payaswini-portfolio-seven.vercel.app/">Portfolio</a></p>
+  </div>
+</footer>
+
+<script src="/vendor/lenis.min.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/hero.js"></script>
+<script src="/assets/home.js"></script>
+</body>
+</html>

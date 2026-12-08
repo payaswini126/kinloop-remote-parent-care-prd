@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KinLoop prototype · Clickable demo</title>
+<meta name="description" content="Clickable KinLoop prototype: child and parent views, one-tap check-in, dose confirmation, refill warning and a live missed check-in escalation ladder.">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/vendor/lenis.css">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><nav class="nav__inner" aria-label="Main">
+  <a class="brand" href="/"><span class="brand__dot" aria-hidden="true"></span><span>KinLoop</span></a>
+  <a class="navlink" href="/">Story</a>
+  <a class="navlink" href="/prd/">PRD</a>
+  <a class="navlink" href="/prototype/" aria-current="page">Prototype</a>
+</nav></header>
+
+<main id="main">
+  <div class="blob c-pink" style="width:380px;height:380px;left:-140px;top:120px" aria-hidden="true"></div>
+  <div class="blob c-mint" style="width:300px;height:300px;right:-80px;bottom:10%;animation-delay:-6s" aria-hidden="true"></div>
+  <div class="wrap proto-wrap">
+    <div class="proto-side">
+      <div class="hud-row hud reveal"><span>Prototype · v0.3</span><span>MVP scope: KL-1 to KL-5</span></div>
+      <h1 data-split>Click around <span class="serif">KinLoop</span>.</h1>
+      <p class="lead reveal" style="--d:.3s">It's Tuesday morning. Appa has checked in; Amma hasn't yet. Play both sides: Ananya in Bengaluru and Amma in Udupi.</p>
+      <div class="reveal" style="--d:.4s;margin:22px 0 6px"><div class="seg" id="mode-seg" role="group" aria-label="Whose phone"><button data-v="child" aria-pressed="true">👩🏽‍💻 Ananya · Bengaluru</button><button data-v="parent" aria-pressed="false">👵🏽 Amma · Udupi</button></div></div>
+      <p class="hud muted reveal" style="--d:.45s;margin:16px 0 6px">Directions</p>
+      <ol class="directions reveal" style="--d:.5s">
+        <li><span>As Ananya, check the home screen, then open Meds and Circle.</span></li>
+        <li><span>Press <b>Skip to 10:00</b> and watch the escalation ladder run.</span></li>
+        <li><span>Switch to Amma and tap the big button to resolve it, or let the neighbour do it.</span></li>
+      </ol>
+      <div class="reveal" style="--d:.55s;display:flex;gap:10px;flex-wrap:wrap">
+        <button class="btn btn--lime" id="skip" data-magnet>⏩ Skip to 10:00</button>
+        <button class="btn btn--ghost" id="reset">↺ Reset demo</button>
+      </div>
+      <div class="card c-plum reveal" style="--d:.6s;margin-top:26px;padding:20px">
+        <span class="mono" style="color:var(--lime)">Event log · HUD</span>
+        <ol id="log" class="mono" style="list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px;text-transform:none;letter-spacing:.02em;max-height:170px;overflow:auto" aria-live="polite"></ol>
+      </div>
+      <p class="label-note">Fictional family and demo data. Nothing is sent anywhere; state stays in this tab.</p>
+    </div>
+    <div class="reveal" style="--d:.2s">
+      <div class="device" id="device">
+        <div class="screen">
+          <div class="statusbar"><span id="clock">09:12</span><span>KinLoop</span><span>5G ▮▮▮</span></div>
+          <div class="toast" id="toast" role="status"></div>
+          <div class="app-body" id="app" tabindex="-1"></div>
+          <nav class="tabbar" id="tabbar" aria-label="App tabs">
+            <button data-tab="home" aria-current="true"><span aria-hidden="true">🏡</span>Home</button>
+            <button data-tab="meds"><span aria-hidden="true">💊</span>Meds</button>
+            <button data-tab="circle"><span aria-hidden="true">🪜</span>Circle</button>
+            <button data-tab="visits"><span aria-hidden="true">🗓️</span>Visits</button>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer"><div class="wrap">
+  <p class="big">Why it's built <a href="/prd/" style="color:var(--marigold)">this <span class="serif">way</span> →</a></p>
+  <p style="color:#CFC6E4;max-width:60ch">Every screen maps to a PRD story: KL-1 check-in, KL-2 ladder, KL-3 doses, KL-4 voice, KL-5 refills.</p>
+</div></footer>
+
+<script src="/vendor/lenis.min.js"></script>
+<script src="/assets/app.js"></script>
+<script src="/assets/prototype.js"></script>
+</body>
+</html>
